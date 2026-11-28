@@ -1,0 +1,104 @@
+{
+  "model_name": "gpt-transcribe",
+  "display_name": "GPT-Transcribe",
+  "vendor": "OpenAI",
+  "homepage": "https://developers.openai.com/api/docs/models/gpt-transcribe",
+  "series": "GPT-Transcribe",
+  "description": "GPT Transcribe is a speech-to-text model for completed audio files, streamed file transcripts, and committed turns in Realtime sessions over WebSocket. It supports unstructured context, keyword hints, and multiple language hints to improve transcription of domain terms, multilingual audio, and code-switching.",
+  "tagline": "High-accuracy speech-to-text model for file and Realtime input transcription",
+  "input_modalities": [
+    "Audio（音频）",
+    "Text（文本）"
+  ],
+  "output_modalities": [
+    "Text（文本）"
+  ],
+  "context_length": null,
+  "max_input_tokens": null,
+  "max_output_tokens": null,
+  "max_reasoning_tokens": null,
+  "knowledge_cutoff": null,
+  "endpoints": [
+    "Realtime transcription",
+    "Transcription"
+  ],
+  "features": [
+    "streaming"
+  ],
+  "unsupported_features": [],
+  "reasoning_efforts": [],
+  "tools": [],
+  "default_snapshot": "gpt-transcribe",
+  "snapshots": [
+    "gpt-transcribe"
+  ],
+  "release_date": null,
+  "release_date_source": "",
+  "pricing": {
+    "text": {
+      "unit": "$/分钟",
+      "input": 0.0045,
+      "output": "-",
+      "cache_read": "-",
+      "cache_write": "-",
+      "cache_storage": "-"
+    },
+    "image": {
+      "unit": "-",
+      "input": "-",
+      "output": "-",
+      "cache_read": "-",
+      "cache_write": "-",
+      "cache_storage": "-"
+    },
+    "audio": {
+      "unit": "$/分钟",
+      "input": 0.0045,
+      "output": "-",
+      "cache_read": "-",
+      "cache_write": "-",
+      "cache_storage": "-"
+    },
+    "video": {
+      "unit": "-",
+      "input": "-",
+      "output": "-",
+      "cache_read": "-",
+      "cache_write": "-",
+      "cache_storage": "-"
+    }
+  },
+  "pricing_all": [
+    {
+      "modality": "audio",
+      "unit": "$/分钟",
+      "label": "Price",
+      "input": 0.0045,
+      "output": "-",
+      "cache_read": "-",
+      "cache_write": "-",
+      "cache_storage": "-"
+    },
+    {
+      "modality": "text",
+      "unit": "$/分钟",
+      "label": "Transcription",
+      "input": 0.0045,
+      "output": "-",
+      "cache_read": "-",
+      "cache_write": "-",
+      "cache_storage": "-"
+    }
+  ],
+  "pricing_source": "model_page+pricing_page",
+  "pricing_notes": [],
+  "pricing_unparsed": [],
+  "deprecated": false,
+  "icon_url": "https://developers.openai.com/OpenAI_Developers.svg",
+  "icon_file": "gpt-transcribe/icon.svg",
+  "model_types": [
+    "Speech-to-Text Models"
+  ],
+  "md_file": "gpt-transcribe/gpt-transcribe.md",
+  "json_file": "gpt-transcribe/gpt-transcribe.json"
+}

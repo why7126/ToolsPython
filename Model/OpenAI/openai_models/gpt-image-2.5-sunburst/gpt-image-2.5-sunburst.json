@@ -1,0 +1,109 @@
+{
+  "model_name": "gpt-image-2.5-sunburst",
+  "display_name": "GPT-Image-2.5 Sunburst",
+  "vendor": "OpenAI",
+  "homepage": "https://developers.openai.com/api/docs/models/gpt-image-2.5-sunburst",
+  "series": "GPT-Image",
+  "description": "GPT Image 2.5 Sunburst generates and edits images from text and image inputs. Use it for workflows where editing precision matters most. It supports `low`, `medium`, `high`, `xhigh`, `max`, and `auto` quality settings. Select it directly in the Image API or as the model of the Responses API image generation tool. Learn more in the image generation guide.",
+  "tagline": "Our most capable model for image generation and editing",
+  "input_modalities": [
+    "Text（文本）",
+    "Image（图片）"
+  ],
+  "output_modalities": [
+    "Image（图片）"
+  ],
+  "context_length": null,
+  "max_input_tokens": null,
+  "max_output_tokens": null,
+  "max_reasoning_tokens": null,
+  "knowledge_cutoff": null,
+  "endpoints": [
+    "Batch",
+    "Image generation",
+    "Image edit"
+  ],
+  "features": [
+    "inpainting"
+  ],
+  "unsupported_features": [],
+  "reasoning_efforts": [],
+  "tools": [],
+  "default_snapshot": "gpt-image-2.5-sunburst-2026-09-08",
+  "snapshots": [
+    "gpt-image-2.5-sunburst",
+    "gpt-image-2.5-sunburst-2026-09-08"
+  ],
+  "release_date": "2026-09-08",
+  "release_date_source": "snapshot",
+  "pricing": {
+    "text": {
+      "unit": "$/M tokens",
+      "input": 5.0,
+      "output": "-",
+      "cache_read": 1.25,
+      "cache_write": "-",
+      "cache_storage": "-"
+    },
+    "image": {
+      "unit": "$/M tokens",
+      "input": 8.0,
+      "output": 30.0,
+      "cache_read": 2.0,
+      "cache_write": "-",
+      "cache_storage": "-"
+    },
+    "audio": {
+      "unit": "-",
+      "input": "-",
+      "output": "-",
+      "cache_read": "-",
+      "cache_write": "-",
+      "cache_storage": "-"
+    },
+    "video": {
+      "unit": "-",
+      "input": "-",
+      "output": "-",
+      "cache_read": "-",
+      "cache_write": "-",
+      "cache_storage": "-"
+    }
+  },
+  "pricing_all": [
+    {
+      "modality": "text",
+      "unit": "$/M tokens",
+      "label": "",
+      "input": 5.0,
+      "output": "-",
+      "cache_read": 1.25,
+      "cache_write": "-",
+      "cache_storage": "-"
+    },
+    {
+      "modality": "image",
+      "unit": "$/M tokens",
+      "label": "",
+      "input": 8.0,
+      "output": 30.0,
+      "cache_read": 2.0,
+      "cache_write": "-",
+      "cache_storage": "-"
+    }
+  ],
+  "pricing_source": "model_page",
+  "pricing_notes": [
+    "Image output costs $30 per million tokens with Standard processing or $15 with Batch processing. Text output is not billed because this model outputs images, not text.",
+    "Token rates match GPT Image 2. The GPT Image 2 calculator does not estimate GPT Image 2.5 token consumption."
+  ],
+  "pricing_unparsed": [],
+  "deprecated": false,
+  "icon_url": "https://developers.openai.com/OpenAI_Developers.svg",
+  "icon_file": "gpt-image-2.5-sunburst/icon.svg",
+  "model_types": [
+    "Image Generation Models"
+  ],
+  "md_file": "gpt-image-2.5-sunburst/gpt-image-2.5-sunburst.md",
+  "json_file": "gpt-image-2.5-sunburst/gpt-image-2.5-sunburst.json"
+}

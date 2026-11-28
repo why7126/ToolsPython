@@ -1,0 +1,95 @@
+{
+  "model_name": "computer-use-preview",
+  "display_name": "computer-use-preview",
+  "vendor": "OpenAI",
+  "homepage": "https://developers.openai.com/api/docs/models/computer-use-preview",
+  "series": "Computer Use",
+  "description": "The computer-use-preview model is a specialized model for the computer use \ntool. It is trained to understand and execute computer tasks.\nSee the computer use guide for more\ninformation. This model is only usable in the \nResponses API.",
+  "tagline": "Specialized model for computer use tool",
+  "input_modalities": [
+    "Text（文本）",
+    "Image（图片）"
+  ],
+  "output_modalities": [
+    "Text（文本）"
+  ],
+  "context_length": 8192,
+  "max_input_tokens": null,
+  "max_output_tokens": 1024,
+  "max_reasoning_tokens": null,
+  "knowledge_cutoff": "2023-10-01",
+  "endpoints": [
+    "Responses",
+    "Batch"
+  ],
+  "features": [
+    "function_calling"
+  ],
+  "unsupported_features": [],
+  "reasoning_efforts": [],
+  "tools": [],
+  "default_snapshot": "computer-use-preview-2025-03-11",
+  "snapshots": [
+    "computer-use-preview-2025-03-11"
+  ],
+  "release_date": "2025-03-11",
+  "release_date_source": "snapshot",
+  "pricing": {
+    "text": {
+      "unit": "$/M tokens",
+      "input": 3.0,
+      "output": 12.0,
+      "cache_read": "-",
+      "cache_write": "-",
+      "cache_storage": "-"
+    },
+    "image": {
+      "unit": "-",
+      "input": "-",
+      "output": "-",
+      "cache_read": "-",
+      "cache_write": "-",
+      "cache_storage": "-"
+    },
+    "audio": {
+      "unit": "-",
+      "input": "-",
+      "output": "-",
+      "cache_read": "-",
+      "cache_write": "-",
+      "cache_storage": "-"
+    },
+    "video": {
+      "unit": "-",
+      "input": "-",
+      "output": "-",
+      "cache_read": "-",
+      "cache_write": "-",
+      "cache_storage": "-"
+    }
+  },
+  "pricing_all": [
+    {
+      "modality": "text",
+      "unit": "$/M tokens",
+      "label": "",
+      "input": 3.0,
+      "output": 12.0,
+      "cache_read": "-",
+      "cache_write": "-",
+      "cache_storage": "-"
+    }
+  ],
+  "pricing_source": "model_page",
+  "pricing_notes": [],
+  "pricing_unparsed": [],
+  "deprecated": true,
+  "icon_url": "https://developers.openai.com/OpenAI_Developers.svg",
+  "icon_file": "computer-use-preview/icon.svg",
+  "model_types": [
+    "Reasoning Models",
+    "Chat Models"
+  ],
+  "md_file": "computer-use-preview/computer-use-preview.md",
+  "json_file": "computer-use-preview/computer-use-preview.json"
+}

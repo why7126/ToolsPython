@@ -1,0 +1,128 @@
+{
+  "model_name": "gpt-6.1-sol",
+  "display_name": "GPT-6.1 Sol",
+  "vendor": "OpenAI",
+  "homepage": "https://developers.openai.com/api/docs/models/gpt-6.1-sol",
+  "series": "GPT-6.1",
+  "description": "GPT-6.1 Sol delivers near-Astra performance at a lower cost for complex coding,\ncomputer use, and professional work. Compare it with Astra on your tasks to\nassess the tradeoff between quality and cost.\n\n`reasoning.effort` supports `low`, `medium` (default), `high`, `xhigh`, and\n`max`. The `none` and `minimal` reasoning efforts are not supported.\n\nUse the Responses API for tool calling. Chat Completions is supported without\ntool calling.\n\nGPT-6.1 Sol supports US and EU data residency. Fast mode is unavailable with EU\ndata residency. See data residency eligibility.\n\nSee GPT-6.1 Sol in the GPT-6 guide and\nmodel-selection guidance.",
+  "tagline": "Near-Astra performance for complex work at a lower cost.",
+  "input_modalities": [
+    "Text（文本）",
+    "Image（图片）"
+  ],
+  "output_modalities": [
+    "Text（文本）"
+  ],
+  "context_length": 1050000,
+  "max_input_tokens": 922000,
+  "max_output_tokens": 128000,
+  "max_reasoning_tokens": null,
+  "knowledge_cutoff": "2026-04-30",
+  "endpoints": [
+    "Chat Completions",
+    "Responses",
+    "Batch"
+  ],
+  "features": [
+    "streaming",
+    "structured_outputs",
+    "function_calling",
+    "file_search",
+    "image_input",
+    "web_search",
+    "prompt_caching"
+  ],
+  "unsupported_features": [
+    "fine_tuning",
+    "predicted_outputs"
+  ],
+  "reasoning_efforts": [
+    "low",
+    "medium",
+    "high",
+    "xhigh",
+    "max"
+  ],
+  "tools": [
+    "web_search",
+    "file_search",
+    "image_generation",
+    "code_interpreter",
+    "hosted_shell",
+    "apply_patch",
+    "skills",
+    "computer_use",
+    "mcp",
+    "tool_search"
+  ],
+  "default_snapshot": "gpt-6.1-sol",
+  "snapshots": [
+    "gpt-6.1-sol"
+  ],
+  "release_date": null,
+  "release_date_source": "",
+  "pricing": {
+    "text": {
+      "unit": "$/M tokens",
+      "input": 2.0,
+      "output": 10.0,
+      "cache_read": 0.1,
+      "cache_write": 2.5,
+      "cache_storage": "-"
+    },
+    "image": {
+      "unit": "-",
+      "input": "-",
+      "output": "-",
+      "cache_read": "-",
+      "cache_write": "-",
+      "cache_storage": "-"
+    },
+    "audio": {
+      "unit": "-",
+      "input": "-",
+      "output": "-",
+      "cache_read": "-",
+      "cache_write": "-",
+      "cache_storage": "-"
+    },
+    "video": {
+      "unit": "-",
+      "input": "-",
+      "output": "-",
+      "cache_read": "-",
+      "cache_write": "-",
+      "cache_storage": "-"
+    }
+  },
+  "pricing_all": [
+    {
+      "modality": "text",
+      "unit": "$/M tokens",
+      "label": "",
+      "input": 2.0,
+      "output": 10.0,
+      "cache_read": 0.1,
+      "cache_write": 2.5,
+      "cache_storage": "-"
+    }
+  ],
+  "pricing_source": "model_page",
+  "pricing_notes": [
+    "Cached input tokens are priced at 5% of the uncached input token rate.",
+    "Cache writes are billed at 1.25x the uncached input token rate.",
+    "Prompts with more than 272K input tokens are priced at 2x input and cache rates and 1.5x output for the full request.",
+    "Fast mode prices are 2x Standard. Batch and Flex prices are 50% lower than Standard.",
+    "Regional processing adds a 10% premium where available."
+  ],
+  "pricing_unparsed": [],
+  "deprecated": false,
+  "icon_url": "https://developers.openai.com/OpenAI_Developers.svg",
+  "icon_file": "gpt-6.1-sol/icon.svg",
+  "model_types": [
+    "Reasoning Models",
+    "Chat Models"
+  ],
+  "md_file": "gpt-6.1-sol/gpt-6.1-sol.md",
+  "json_file": "gpt-6.1-sol/gpt-6.1-sol.json"
+}

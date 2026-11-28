@@ -1,0 +1,90 @@
+{
+  "model_name": "gpt-oss-120b",
+  "display_name": "gpt-oss-120b",
+  "vendor": "OpenAI",
+  "homepage": "https://developers.openai.com/api/docs/models/gpt-oss-120b",
+  "series": "gpt-oss",
+  "description": "`gpt-oss-120b`is our most powerful open-weight model, which fits into a single \nH100 GPU (117B parameters with 5.1B active parameters).\n\nDownload gpt-oss-120b on HuggingFace.\n\n**Key features**\n\n- **Permissive Apache 2.0 license:** Build freely without copyleft restrictions or patent risk—ideal for experimentation, customization, and commercial deployment.\n- **Configurable reasoning effort:** Easily adjust the reasoning effort (low, medium, high) based on your specific use case and latency needs.\n- **Full chain-of-thought:** Gain complete access to the model's reasoning process, facilitating easier debugging and increased trust in outputs.\n- **Fine-tunable:** Fully customize models to your specific use case through parameter fine-tuning.\n- **Agentic capabilities:** Use the models' native capabilities for function calling, web browsing, Python code execution, and structured outputs.",
+  "tagline": "Most powerful open-weight model, fits into an H100 GPU",
+  "input_modalities": [
+    "Text（文本）"
+  ],
+  "output_modalities": [
+    "Text（文本）"
+  ],
+  "context_length": 131072,
+  "max_input_tokens": null,
+  "max_output_tokens": 131072,
+  "max_reasoning_tokens": null,
+  "knowledge_cutoff": "2024-06-01",
+  "endpoints": [
+    "Responses",
+    "Batch"
+  ],
+  "features": [
+    "streaming",
+    "structured_outputs",
+    "function_calling"
+  ],
+  "unsupported_features": [],
+  "reasoning_efforts": [],
+  "tools": [
+    "function_calling",
+    "code_interpreter",
+    "mcp",
+    "web_search"
+  ],
+  "default_snapshot": "gpt-oss-120b",
+  "snapshots": [
+    "gpt-oss-120b"
+  ],
+  "release_date": null,
+  "release_date_source": "",
+  "pricing": {
+    "text": {
+      "unit": "-",
+      "input": "-",
+      "output": "-",
+      "cache_read": "-",
+      "cache_write": "-",
+      "cache_storage": "-"
+    },
+    "image": {
+      "unit": "-",
+      "input": "-",
+      "output": "-",
+      "cache_read": "-",
+      "cache_write": "-",
+      "cache_storage": "-"
+    },
+    "audio": {
+      "unit": "-",
+      "input": "-",
+      "output": "-",
+      "cache_read": "-",
+      "cache_write": "-",
+      "cache_storage": "-"
+    },
+    "video": {
+      "unit": "-",
+      "input": "-",
+      "output": "-",
+      "cache_read": "-",
+      "cache_write": "-",
+      "cache_storage": "-"
+    }
+  },
+  "pricing_all": [],
+  "pricing_source": "",
+  "pricing_notes": [],
+  "pricing_unparsed": [],
+  "deprecated": false,
+  "icon_url": "https://developers.openai.com/OpenAI_Developers.svg",
+  "icon_file": "gpt-oss-120b/icon.svg",
+  "model_types": [
+    "Reasoning Models",
+    "Chat Models"
+  ],
+  "md_file": "gpt-oss-120b/gpt-oss-120b.md",
+  "json_file": "gpt-oss-120b/gpt-oss-120b.json"
+}

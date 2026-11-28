@@ -1,0 +1,97 @@
+{
+  "model_name": "gpt-3.5-turbo",
+  "display_name": "GPT-3.5 Turbo",
+  "vendor": "OpenAI",
+  "homepage": "https://developers.openai.com/api/docs/models/gpt-3.5-turbo",
+  "series": "GPT-3.5",
+  "description": "GPT-3.5 Turbo models can understand and generate natural language or code and have been optimized for chat using the Chat Completions API but work well for non-chat tasks as well. As of July 2024, use gpt-4o-mini in place of GPT-3.5 Turbo, as it is cheaper, more capable, multimodal, and just as fast. GPT-3.5 Turbo is still available for use in the API.",
+  "tagline": "Legacy GPT model for cheaper chat and non-chat tasks",
+  "input_modalities": [
+    "Text（文本）"
+  ],
+  "output_modalities": [
+    "Text（文本）"
+  ],
+  "context_length": 16385,
+  "max_input_tokens": null,
+  "max_output_tokens": 4096,
+  "max_reasoning_tokens": null,
+  "knowledge_cutoff": "2021-09-01",
+  "endpoints": [
+    "Chat Completions",
+    "Responses",
+    "Batch",
+    "Fine-tuning"
+  ],
+  "features": [
+    "fine_tuning"
+  ],
+  "unsupported_features": [],
+  "reasoning_efforts": [],
+  "tools": [],
+  "default_snapshot": "gpt-3.5-turbo-0125",
+  "snapshots": [
+    "gpt-3.5-turbo-0125",
+    "gpt-3.5-turbo-1106",
+    "gpt-3.5-turbo-instruct"
+  ],
+  "release_date": null,
+  "release_date_source": "",
+  "pricing": {
+    "text": {
+      "unit": "$/M tokens",
+      "input": 0.5,
+      "output": 1.5,
+      "cache_read": "-",
+      "cache_write": "-",
+      "cache_storage": "-"
+    },
+    "image": {
+      "unit": "-",
+      "input": "-",
+      "output": "-",
+      "cache_read": "-",
+      "cache_write": "-",
+      "cache_storage": "-"
+    },
+    "audio": {
+      "unit": "-",
+      "input": "-",
+      "output": "-",
+      "cache_read": "-",
+      "cache_write": "-",
+      "cache_storage": "-"
+    },
+    "video": {
+      "unit": "-",
+      "input": "-",
+      "output": "-",
+      "cache_read": "-",
+      "cache_write": "-",
+      "cache_storage": "-"
+    }
+  },
+  "pricing_all": [
+    {
+      "modality": "text",
+      "unit": "$/M tokens",
+      "label": "",
+      "input": 0.5,
+      "output": 1.5,
+      "cache_read": "-",
+      "cache_write": "-",
+      "cache_storage": "-"
+    }
+  ],
+  "pricing_source": "model_page",
+  "pricing_notes": [],
+  "pricing_unparsed": [],
+  "deprecated": true,
+  "icon_url": "https://developers.openai.com/OpenAI_Developers.svg",
+  "icon_file": "gpt-3.5-turbo/icon.svg",
+  "model_types": [
+    "Chat Models"
+  ],
+  "md_file": "gpt-3.5-turbo/gpt-3.5-turbo.md",
+  "json_file": "gpt-3.5-turbo/gpt-3.5-turbo.json"
+}

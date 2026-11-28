@@ -1,0 +1,83 @@
+{
+  "model_name": "omni-moderation-latest",
+  "display_name": "omni-moderation",
+  "vendor": "OpenAI",
+  "homepage": "https://developers.openai.com/api/docs/models/omni-moderation-latest",
+  "series": "moderation",
+  "description": "Moderation models are free models designed to detect harmful content.\nThis model is our most capable moderation model, accepting images as input as well.\nYou can find the model card here.",
+  "tagline": "Identify potentially harmful content in text and images",
+  "input_modalities": [
+    "Text（文本）",
+    "Image（图片）"
+  ],
+  "output_modalities": [
+    "Text（文本）"
+  ],
+  "context_length": null,
+  "max_input_tokens": null,
+  "max_output_tokens": null,
+  "max_reasoning_tokens": null,
+  "knowledge_cutoff": null,
+  "endpoints": [
+    "Batch",
+    "Moderation"
+  ],
+  "features": [
+    "image_input"
+  ],
+  "unsupported_features": [],
+  "reasoning_efforts": [],
+  "tools": [],
+  "default_snapshot": "omni-moderation-2024-09-26",
+  "snapshots": [
+    "omni-moderation-2024-09-26"
+  ],
+  "release_date": "2024-09-26",
+  "release_date_source": "snapshot",
+  "pricing": {
+    "text": {
+      "unit": "-",
+      "input": "-",
+      "output": "-",
+      "cache_read": "-",
+      "cache_write": "-",
+      "cache_storage": "-"
+    },
+    "image": {
+      "unit": "-",
+      "input": "-",
+      "output": "-",
+      "cache_read": "-",
+      "cache_write": "-",
+      "cache_storage": "-"
+    },
+    "audio": {
+      "unit": "-",
+      "input": "-",
+      "output": "-",
+      "cache_read": "-",
+      "cache_write": "-",
+      "cache_storage": "-"
+    },
+    "video": {
+      "unit": "-",
+      "input": "-",
+      "output": "-",
+      "cache_read": "-",
+      "cache_write": "-",
+      "cache_storage": "-"
+    }
+  },
+  "pricing_all": [],
+  "pricing_source": "",
+  "pricing_notes": [],
+  "pricing_unparsed": [],
+  "deprecated": false,
+  "icon_url": "https://developers.openai.com/OpenAI_Developers.svg",
+  "icon_file": "omni-moderation-latest/icon.svg",
+  "model_types": [
+    "Moderation Models"
+  ],
+  "md_file": "omni-moderation-latest/omni-moderation-latest.md",
+  "json_file": "omni-moderation-latest/omni-moderation-latest.json"
+}

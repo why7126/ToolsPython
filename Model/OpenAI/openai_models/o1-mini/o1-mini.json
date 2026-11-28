@@ -1,0 +1,100 @@
+{
+  "model_name": "o1-mini",
+  "display_name": "o1-mini",
+  "vendor": "OpenAI",
+  "homepage": "https://developers.openai.com/api/docs/models/o1-mini",
+  "series": "o1",
+  "description": "The o1 reasoning model is designed to solve hard problems across domains. o1-mini is a faster and more affordable reasoning model, but we recommend using the newer o3-mini model that features higher intelligence at the same latency and price as o1-mini.",
+  "tagline": "A small model alternative to o1",
+  "input_modalities": [
+    "Text（文本）"
+  ],
+  "output_modalities": [
+    "Text（文本）"
+  ],
+  "context_length": 128000,
+  "max_input_tokens": null,
+  "max_output_tokens": 65536,
+  "max_reasoning_tokens": null,
+  "knowledge_cutoff": "2023-10-01",
+  "endpoints": [
+    "Chat Completions",
+    "Assistants"
+  ],
+  "features": [
+    "streaming",
+    "file_search",
+    "file_uploads"
+  ],
+  "unsupported_features": [],
+  "reasoning_efforts": [],
+  "tools": [
+    "file_search",
+    "code_interpreter",
+    "mcp"
+  ],
+  "default_snapshot": "o1-mini-2024-09-12",
+  "snapshots": [
+    "o1-mini-2024-09-12"
+  ],
+  "release_date": "2024-09-12",
+  "release_date_source": "snapshot",
+  "pricing": {
+    "text": {
+      "unit": "$/M tokens",
+      "input": 1.1,
+      "output": 4.4,
+      "cache_read": 0.55,
+      "cache_write": "-",
+      "cache_storage": "-"
+    },
+    "image": {
+      "unit": "-",
+      "input": "-",
+      "output": "-",
+      "cache_read": "-",
+      "cache_write": "-",
+      "cache_storage": "-"
+    },
+    "audio": {
+      "unit": "-",
+      "input": "-",
+      "output": "-",
+      "cache_read": "-",
+      "cache_write": "-",
+      "cache_storage": "-"
+    },
+    "video": {
+      "unit": "-",
+      "input": "-",
+      "output": "-",
+      "cache_read": "-",
+      "cache_write": "-",
+      "cache_storage": "-"
+    }
+  },
+  "pricing_all": [
+    {
+      "modality": "text",
+      "unit": "$/M tokens",
+      "label": "",
+      "input": 1.1,
+      "output": 4.4,
+      "cache_read": 0.55,
+      "cache_write": "-",
+      "cache_storage": "-"
+    }
+  ],
+  "pricing_source": "model_page",
+  "pricing_notes": [],
+  "pricing_unparsed": [],
+  "deprecated": true,
+  "icon_url": "https://developers.openai.com/OpenAI_Developers.svg",
+  "icon_file": "o1-mini/icon.svg",
+  "model_types": [
+    "Reasoning Models",
+    "Chat Models"
+  ],
+  "md_file": "o1-mini/o1-mini.md",
+  "json_file": "o1-mini/o1-mini.json"
+}

@@ -1,0 +1,4 @@
+openai
+python-dotenv
+# SerpApi工具调用需要
+google-search-results

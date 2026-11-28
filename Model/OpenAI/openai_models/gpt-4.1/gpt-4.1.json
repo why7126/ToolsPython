@@ -1,0 +1,113 @@
+{
+  "model_name": "gpt-4.1",
+  "display_name": "GPT-4.1",
+  "vendor": "OpenAI",
+  "homepage": "https://developers.openai.com/api/docs/models/gpt-4.1",
+  "series": "GPT-4.1",
+  "description": "GPT-4.1 excels at instruction following and tool calling, with broad \nknowledge across domains. It features a 1M token context window, and\nlow latency without a reasoning step.\n\nNote that we recommend starting with GPT-5 for complex tasks.",
+  "tagline": "Smartest non-reasoning model",
+  "input_modalities": [
+    "Text（文本）",
+    "Image（图片）"
+  ],
+  "output_modalities": [
+    "Text（文本）"
+  ],
+  "context_length": 1047576,
+  "max_input_tokens": null,
+  "max_output_tokens": 32768,
+  "max_reasoning_tokens": null,
+  "knowledge_cutoff": "2024-06-01",
+  "endpoints": [
+    "Chat Completions",
+    "Responses",
+    "Assistants",
+    "Batch",
+    "Fine-tuning"
+  ],
+  "features": [
+    "streaming",
+    "structured_outputs",
+    "predicted_outputs",
+    "function_calling",
+    "file_search",
+    "file_uploads",
+    "image_input",
+    "web_search",
+    "fine_tuning",
+    "prompt_caching"
+  ],
+  "unsupported_features": [],
+  "reasoning_efforts": [],
+  "tools": [
+    "function_calling",
+    "web_search",
+    "file_search",
+    "image_generation",
+    "code_interpreter",
+    "mcp"
+  ],
+  "default_snapshot": "gpt-4.1-2025-04-14",
+  "snapshots": [
+    "gpt-4.1-2025-04-14"
+  ],
+  "release_date": "2025-04-14",
+  "release_date_source": "snapshot",
+  "pricing": {
+    "text": {
+      "unit": "$/M tokens",
+      "input": 2.0,
+      "output": 8.0,
+      "cache_read": 0.5,
+      "cache_write": "-",
+      "cache_storage": "-"
+    },
+    "image": {
+      "unit": "-",
+      "input": "-",
+      "output": "-",
+      "cache_read": "-",
+      "cache_write": "-",
+      "cache_storage": "-"
+    },
+    "audio": {
+      "unit": "-",
+      "input": "-",
+      "output": "-",
+      "cache_read": "-",
+      "cache_write": "-",
+      "cache_storage": "-"
+    },
+    "video": {
+      "unit": "-",
+      "input": "-",
+      "output": "-",
+      "cache_read": "-",
+      "cache_write": "-",
+      "cache_storage": "-"
+    }
+  },
+  "pricing_all": [
+    {
+      "modality": "text",
+      "unit": "$/M tokens",
+      "label": "",
+      "input": 2.0,
+      "output": 8.0,
+      "cache_read": 0.5,
+      "cache_write": "-",
+      "cache_storage": "-"
+    }
+  ],
+  "pricing_source": "model_page",
+  "pricing_notes": [],
+  "pricing_unparsed": [],
+  "deprecated": false,
+  "icon_url": "https://developers.openai.com/OpenAI_Developers.svg",
+  "icon_file": "gpt-4.1/icon.svg",
+  "model_types": [
+    "Chat Models"
+  ],
+  "md_file": "gpt-4.1/gpt-4.1.md",
+  "json_file": "gpt-4.1/gpt-4.1.json"
+}

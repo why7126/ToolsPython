@@ -1,0 +1,14 @@
+# 忽略所有 .env 结尾的文件
+*.env
+
+# 本地相册接口响应
+/json/get_json/data/data.json
+/json/get_json/data/data[1-5].json
+
+# 操作系统与 Python 缓存
+*.DS_Store
+__pycache__/
+*.pyc
+
+# 语音合成中间文件
+/Voices/中泰对话生成/parts/

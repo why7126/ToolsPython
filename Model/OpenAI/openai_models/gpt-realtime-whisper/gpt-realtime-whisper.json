@@ -1,0 +1,105 @@
+{
+  "model_name": "gpt-realtime-whisper",
+  "display_name": "GPT-Realtime-Whisper",
+  "vendor": "OpenAI",
+  "homepage": "https://developers.openai.com/api/docs/models/gpt-realtime-whisper",
+  "series": "GPT-Realtime",
+  "description": "GPT-Realtime-Whisper is a streaming speech-to-text model for applications that need low-latency transcript deltas from live audio. It is designed for realtime use cases where developers need to tune latency and accuracy. GPT-Realtime-Whisper is priced by audio duration rather than text tokens.",
+  "tagline": "Streaming speech-to-text model for realtime transcription",
+  "input_modalities": [
+    "Audio（音频）",
+    "Text（文本）"
+  ],
+  "output_modalities": [
+    "Text（文本）"
+  ],
+  "context_length": 16000,
+  "max_input_tokens": null,
+  "max_output_tokens": 2000,
+  "max_reasoning_tokens": null,
+  "knowledge_cutoff": "2024-09-30",
+  "endpoints": [
+    "Realtime transcription"
+  ],
+  "features": [
+    "streaming"
+  ],
+  "unsupported_features": [],
+  "reasoning_efforts": [],
+  "tools": [],
+  "default_snapshot": "gpt-realtime-whisper",
+  "snapshots": [
+    "gpt-realtime-whisper"
+  ],
+  "release_date": null,
+  "release_date_source": "",
+  "pricing": {
+    "text": {
+      "unit": "$/分钟",
+      "input": 0.017,
+      "output": "-",
+      "cache_read": "-",
+      "cache_write": "-",
+      "cache_storage": "-"
+    },
+    "image": {
+      "unit": "-",
+      "input": "-",
+      "output": "-",
+      "cache_read": "-",
+      "cache_write": "-",
+      "cache_storage": "-"
+    },
+    "audio": {
+      "unit": "$/分钟",
+      "input": 0.017,
+      "output": "-",
+      "cache_read": "-",
+      "cache_write": "-",
+      "cache_storage": "-"
+    },
+    "video": {
+      "unit": "-",
+      "input": "-",
+      "output": "-",
+      "cache_read": "-",
+      "cache_write": "-",
+      "cache_storage": "-"
+    }
+  },
+  "pricing_all": [
+    {
+      "modality": "audio",
+      "unit": "$/分钟",
+      "label": "Price",
+      "input": 0.017,
+      "output": "-",
+      "cache_read": "-",
+      "cache_write": "-",
+      "cache_storage": "-"
+    },
+    {
+      "modality": "text",
+      "unit": "$/分钟",
+      "label": "Live transcription",
+      "input": 0.017,
+      "output": "-",
+      "cache_read": "-",
+      "cache_write": "-",
+      "cache_storage": "-"
+    }
+  ],
+  "pricing_source": "model_page+pricing_page",
+  "pricing_notes": [
+    "GPT-Realtime-Whisper is priced by audio duration rather than text tokens."
+  ],
+  "pricing_unparsed": [],
+  "deprecated": false,
+  "icon_url": "https://developers.openai.com/OpenAI_Developers.svg",
+  "icon_file": "gpt-realtime-whisper/icon.svg",
+  "model_types": [
+    "Speech-to-Text Models"
+  ],
+  "md_file": "gpt-realtime-whisper/gpt-realtime-whisper.md",
+  "json_file": "gpt-realtime-whisper/gpt-realtime-whisper.json"
+}

@@ -1,0 +1,102 @@
+{
+  "model_name": "gpt-live-1",
+  "display_name": "GPT-Live 1",
+  "vendor": "OpenAI",
+  "homepage": "https://developers.openai.com/api/docs/models/gpt-live-1",
+  "series": "GPT-Live",
+  "description": "GPT-Live 1 is a full-duplex voice model for real-time conversations. It can listen and speak at the same time, and delegate reasoning and tool use to a backend agent.\n\nLearn how to get started with GPT-Live, configure delegation, and prompt the model.",
+  "tagline": "Our premier model for natural, expressive voice conversations with smooth interruption handling.",
+  "input_modalities": [
+    "Audio（音频）",
+    "Text（文本）"
+  ],
+  "output_modalities": [
+    "Audio（音频）",
+    "Text（文本）"
+  ],
+  "context_length": null,
+  "max_input_tokens": null,
+  "max_output_tokens": null,
+  "max_reasoning_tokens": null,
+  "knowledge_cutoff": "2025-07-31",
+  "endpoints": [
+    "Live"
+  ],
+  "features": [
+    "streaming",
+    "function_calling"
+  ],
+  "unsupported_features": [
+    "structured_outputs",
+    "fine_tuning",
+    "predicted_outputs"
+  ],
+  "reasoning_efforts": [],
+  "tools": [],
+  "default_snapshot": "gpt-live-1",
+  "snapshots": [
+    "gpt-live-1"
+  ],
+  "release_date": null,
+  "release_date_source": "",
+  "pricing": {
+    "text": {
+      "unit": "$/分钟",
+      "input": 0.05,
+      "output": "-",
+      "cache_read": "-",
+      "cache_write": "-",
+      "cache_storage": "-"
+    },
+    "image": {
+      "unit": "-",
+      "input": "-",
+      "output": "-",
+      "cache_read": "-",
+      "cache_write": "-",
+      "cache_storage": "-"
+    },
+    "audio": {
+      "unit": "-",
+      "input": "-",
+      "output": "-",
+      "cache_read": "-",
+      "cache_write": "-",
+      "cache_storage": "-"
+    },
+    "video": {
+      "unit": "-",
+      "input": "-",
+      "output": "-",
+      "cache_read": "-",
+      "cache_write": "-",
+      "cache_storage": "-"
+    }
+  },
+  "pricing_all": [
+    {
+      "modality": "text",
+      "unit": "$/分钟",
+      "label": "Per minute",
+      "input": 0.05,
+      "output": "-",
+      "cache_read": "-",
+      "cache_write": "-",
+      "cache_storage": "-"
+    }
+  ],
+  "pricing_source": "model_page",
+  "pricing_notes": [
+    "Session duration is not rounded up to the next whole minute.",
+    "Backend Responses calls use the normal pricing for the configured model and tools."
+  ],
+  "pricing_unparsed": [],
+  "deprecated": false,
+  "icon_url": "https://developers.openai.com/OpenAI_Developers.svg",
+  "icon_file": "gpt-live-1/icon.svg",
+  "model_types": [
+    "Realtime Models"
+  ],
+  "md_file": "gpt-live-1/gpt-live-1.md",
+  "json_file": "gpt-live-1/gpt-live-1.json"
+}

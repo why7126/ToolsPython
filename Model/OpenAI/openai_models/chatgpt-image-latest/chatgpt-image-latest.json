@@ -1,0 +1,136 @@
+{
+  "model_name": "chatgpt-image-latest",
+  "display_name": "chatgpt-image-latest",
+  "vendor": "OpenAI",
+  "homepage": "https://developers.openai.com/api/docs/models/chatgpt-image-latest",
+  "series": "ChatGPT",
+  "description": "This points to the Image snapshot previously used in ChatGPT. We recommend GPT-Image-2.5 Sunburst for API use.",
+  "tagline": "Previous image model used in ChatGPT.",
+  "input_modalities": [
+    "Text（文本）",
+    "Image（图片）"
+  ],
+  "output_modalities": [
+    "Image（图片）",
+    "Text（文本）"
+  ],
+  "context_length": null,
+  "max_input_tokens": null,
+  "max_output_tokens": null,
+  "max_reasoning_tokens": null,
+  "knowledge_cutoff": null,
+  "endpoints": [
+    "Batch",
+    "Image generation",
+    "Image edit"
+  ],
+  "features": [
+    "inpainting"
+  ],
+  "unsupported_features": [],
+  "reasoning_efforts": [],
+  "tools": [],
+  "default_snapshot": "chatgpt-image-latest",
+  "snapshots": [
+    "chatgpt-image-latest"
+  ],
+  "release_date": null,
+  "release_date_source": "",
+  "pricing": {
+    "text": {
+      "unit": "$/M tokens",
+      "input": 5.0,
+      "output": 10.0,
+      "cache_read": 1.25,
+      "cache_write": "-",
+      "cache_storage": "-"
+    },
+    "image": {
+      "unit": "$/M tokens",
+      "input": 8.0,
+      "output": 32.0,
+      "cache_read": 2.0,
+      "cache_write": "-",
+      "cache_storage": "-"
+    },
+    "audio": {
+      "unit": "-",
+      "input": "-",
+      "output": "-",
+      "cache_read": "-",
+      "cache_write": "-",
+      "cache_storage": "-"
+    },
+    "video": {
+      "unit": "-",
+      "input": "-",
+      "output": "-",
+      "cache_read": "-",
+      "cache_write": "-",
+      "cache_storage": "-"
+    }
+  },
+  "pricing_all": [
+    {
+      "modality": "text",
+      "unit": "$/M tokens",
+      "label": "",
+      "input": 5.0,
+      "output": 10.0,
+      "cache_read": 1.25,
+      "cache_write": "-",
+      "cache_storage": "-"
+    },
+    {
+      "modality": "image",
+      "unit": "$/M tokens",
+      "label": "",
+      "input": 8.0,
+      "output": 32.0,
+      "cache_read": 2.0,
+      "cache_write": "-",
+      "cache_storage": "-"
+    },
+    {
+      "modality": "image",
+      "unit": "$/张",
+      "label": "1024x1024",
+      "input": "-",
+      "output": 0.133,
+      "cache_read": "-",
+      "cache_write": "-",
+      "cache_storage": "-"
+    },
+    {
+      "modality": "image",
+      "unit": "$/张",
+      "label": "1024x1536",
+      "input": "-",
+      "output": 0.2,
+      "cache_read": "-",
+      "cache_write": "-",
+      "cache_storage": "-"
+    },
+    {
+      "modality": "image",
+      "unit": "$/张",
+      "label": "1536x1024",
+      "input": "-",
+      "output": 0.2,
+      "cache_read": "-",
+      "cache_write": "-",
+      "cache_storage": "-"
+    }
+  ],
+  "pricing_source": "model_page",
+  "pricing_notes": [],
+  "pricing_unparsed": [],
+  "deprecated": true,
+  "icon_url": "https://developers.openai.com/OpenAI_Developers.svg",
+  "icon_file": "chatgpt-image-latest/icon.svg",
+  "model_types": [
+    "Image Generation Models"
+  ],
+  "md_file": "chatgpt-image-latest/chatgpt-image-latest.md",
+  "json_file": "chatgpt-image-latest/chatgpt-image-latest.json"
+}

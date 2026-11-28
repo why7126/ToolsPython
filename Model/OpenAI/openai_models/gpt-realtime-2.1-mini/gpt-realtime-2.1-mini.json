@@ -1,0 +1,117 @@
+{
+  "model_name": "gpt-realtime-2.1-mini",
+  "display_name": "GPT-Realtime-2.1 Mini",
+  "vendor": "OpenAI",
+  "homepage": "https://developers.openai.com/api/docs/models/gpt-realtime-2.1-mini",
+  "series": "GPT-Realtime",
+  "description": "GPT-Realtime-2.1 Mini is a distilled reasoning model for faster, lower-cost realtime voice interactions. It supports audio and text inputs over WebRTC, WebSocket, or SIP connections and improves alphanumeric recognition over GPT-Realtime-2.",
+  "tagline": "Reasoning model with tool use",
+  "input_modalities": [
+    "Text（文本）",
+    "Audio（音频）",
+    "Image（图片）"
+  ],
+  "output_modalities": [
+    "Text（文本）",
+    "Audio（音频）"
+  ],
+  "context_length": 128000,
+  "max_input_tokens": null,
+  "max_output_tokens": 32000,
+  "max_reasoning_tokens": null,
+  "knowledge_cutoff": "2024-09-30",
+  "endpoints": [
+    "Realtime"
+  ],
+  "features": [
+    "function_calling",
+    "prompt_caching"
+  ],
+  "unsupported_features": [],
+  "reasoning_efforts": [],
+  "tools": [],
+  "default_snapshot": "gpt-realtime-2.1-mini",
+  "snapshots": [
+    "gpt-realtime-2.1-mini"
+  ],
+  "release_date": null,
+  "release_date_source": "",
+  "pricing": {
+    "text": {
+      "unit": "$/M tokens",
+      "input": 0.6,
+      "output": 2.4,
+      "cache_read": 0.06,
+      "cache_write": "-",
+      "cache_storage": "-"
+    },
+    "image": {
+      "unit": "$/M tokens",
+      "input": 0.8,
+      "output": "-",
+      "cache_read": 0.08,
+      "cache_write": "-",
+      "cache_storage": "-"
+    },
+    "audio": {
+      "unit": "$/M tokens",
+      "input": 10.0,
+      "output": 20.0,
+      "cache_read": 0.3,
+      "cache_write": "-",
+      "cache_storage": "-"
+    },
+    "video": {
+      "unit": "-",
+      "input": "-",
+      "output": "-",
+      "cache_read": "-",
+      "cache_write": "-",
+      "cache_storage": "-"
+    }
+  },
+  "pricing_all": [
+    {
+      "modality": "text",
+      "unit": "$/M tokens",
+      "label": "",
+      "input": 0.6,
+      "output": 2.4,
+      "cache_read": 0.06,
+      "cache_write": "-",
+      "cache_storage": "-"
+    },
+    {
+      "modality": "audio",
+      "unit": "$/M tokens",
+      "label": "",
+      "input": 10.0,
+      "output": 20.0,
+      "cache_read": 0.3,
+      "cache_write": "-",
+      "cache_storage": "-"
+    },
+    {
+      "modality": "image",
+      "unit": "$/M tokens",
+      "label": "",
+      "input": 0.8,
+      "output": "-",
+      "cache_read": 0.08,
+      "cache_write": "-",
+      "cache_storage": "-"
+    }
+  ],
+  "pricing_source": "model_page",
+  "pricing_notes": [],
+  "pricing_unparsed": [],
+  "deprecated": false,
+  "icon_url": "https://developers.openai.com/OpenAI_Developers.svg",
+  "icon_file": "gpt-realtime-2.1-mini/icon.svg",
+  "model_types": [
+    "Reasoning Models",
+    "Realtime Models"
+  ],
+  "md_file": "gpt-realtime-2.1-mini/gpt-realtime-2.1-mini.md",
+  "json_file": "gpt-realtime-2.1-mini/gpt-realtime-2.1-mini.json"
+}

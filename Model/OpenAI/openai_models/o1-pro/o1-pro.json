@@ -1,0 +1,101 @@
+{
+  "model_name": "o1-pro",
+  "display_name": "o1-pro",
+  "vendor": "OpenAI",
+  "homepage": "https://developers.openai.com/api/docs/models/o1-pro",
+  "series": "o1",
+  "description": "The o1 series of models are trained with reinforcement learning to think \nbefore they answer and perform complex reasoning. The o1-pro model uses more \ncompute to think harder and provide consistently better answers.\n\no1-pro is available in the Responses API only\nto enable support for multi-turn model interactions before responding to API\nrequests, and other advanced API features in the future.",
+  "tagline": "Version of o1 with more compute for better responses",
+  "input_modalities": [
+    "Text（文本）",
+    "Image（图片）"
+  ],
+  "output_modalities": [
+    "Text（文本）"
+  ],
+  "context_length": 200000,
+  "max_input_tokens": null,
+  "max_output_tokens": 100000,
+  "max_reasoning_tokens": null,
+  "knowledge_cutoff": "2023-10-01",
+  "endpoints": [
+    "Responses",
+    "Batch"
+  ],
+  "features": [
+    "structured_outputs",
+    "function_calling",
+    "image_input"
+  ],
+  "unsupported_features": [],
+  "reasoning_efforts": [],
+  "tools": [
+    "function_calling",
+    "file_search",
+    "mcp"
+  ],
+  "default_snapshot": "o1-pro-2025-03-19",
+  "snapshots": [
+    "o1-pro-2025-03-19"
+  ],
+  "release_date": "2025-03-19",
+  "release_date_source": "snapshot",
+  "pricing": {
+    "text": {
+      "unit": "$/M tokens",
+      "input": 150.0,
+      "output": 600.0,
+      "cache_read": "-",
+      "cache_write": "-",
+      "cache_storage": "-"
+    },
+    "image": {
+      "unit": "-",
+      "input": "-",
+      "output": "-",
+      "cache_read": "-",
+      "cache_write": "-",
+      "cache_storage": "-"
+    },
+    "audio": {
+      "unit": "-",
+      "input": "-",
+      "output": "-",
+      "cache_read": "-",
+      "cache_write": "-",
+      "cache_storage": "-"
+    },
+    "video": {
+      "unit": "-",
+      "input": "-",
+      "output": "-",
+      "cache_read": "-",
+      "cache_write": "-",
+      "cache_storage": "-"
+    }
+  },
+  "pricing_all": [
+    {
+      "modality": "text",
+      "unit": "$/M tokens",
+      "label": "",
+      "input": 150.0,
+      "output": 600.0,
+      "cache_read": "-",
+      "cache_write": "-",
+      "cache_storage": "-"
+    }
+  ],
+  "pricing_source": "model_page",
+  "pricing_notes": [],
+  "pricing_unparsed": [],
+  "deprecated": true,
+  "icon_url": "https://developers.openai.com/OpenAI_Developers.svg",
+  "icon_file": "o1-pro/icon.svg",
+  "model_types": [
+    "Reasoning Models",
+    "Chat Models"
+  ],
+  "md_file": "o1-pro/o1-pro.md",
+  "json_file": "o1-pro/o1-pro.json"
+}

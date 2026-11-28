@@ -1,0 +1,105 @@
+{
+  "model_name": "gpt-realtime-translate",
+  "display_name": "GPT-Realtime-Translate",
+  "vendor": "OpenAI",
+  "homepage": "https://developers.openai.com/api/docs/models/gpt-realtime-translate",
+  "series": "GPT-Realtime",
+  "description": "GPT-Realtime-Translate is a streaming speech-to-speech translation model for live multilingual audio experiences. It uses a dedicated realtime translation endpoint and returns translated audio plus transcript deltas while source audio is still arriving. GPT-Realtime-Translate is priced by audio duration rather than text tokens.",
+  "tagline": "Streaming speech-to-speech translation model",
+  "input_modalities": [
+    "Audio（音频）"
+  ],
+  "output_modalities": [
+    "Audio（音频）",
+    "Text（文本）"
+  ],
+  "context_length": 16000,
+  "max_input_tokens": null,
+  "max_output_tokens": 2000,
+  "max_reasoning_tokens": null,
+  "knowledge_cutoff": "2024-09-30",
+  "endpoints": [
+    "Realtime translation"
+  ],
+  "features": [
+    "streaming"
+  ],
+  "unsupported_features": [],
+  "reasoning_efforts": [],
+  "tools": [],
+  "default_snapshot": "gpt-realtime-translate",
+  "snapshots": [
+    "gpt-realtime-translate"
+  ],
+  "release_date": null,
+  "release_date_source": "",
+  "pricing": {
+    "text": {
+      "unit": "$/分钟",
+      "input": 0.034,
+      "output": "-",
+      "cache_read": "-",
+      "cache_write": "-",
+      "cache_storage": "-"
+    },
+    "image": {
+      "unit": "-",
+      "input": "-",
+      "output": "-",
+      "cache_read": "-",
+      "cache_write": "-",
+      "cache_storage": "-"
+    },
+    "audio": {
+      "unit": "$/分钟",
+      "input": 0.034,
+      "output": "-",
+      "cache_read": "-",
+      "cache_write": "-",
+      "cache_storage": "-"
+    },
+    "video": {
+      "unit": "-",
+      "input": "-",
+      "output": "-",
+      "cache_read": "-",
+      "cache_write": "-",
+      "cache_storage": "-"
+    }
+  },
+  "pricing_all": [
+    {
+      "modality": "audio",
+      "unit": "$/分钟",
+      "label": "Price",
+      "input": 0.034,
+      "output": "-",
+      "cache_read": "-",
+      "cache_write": "-",
+      "cache_storage": "-"
+    },
+    {
+      "modality": "text",
+      "unit": "$/分钟",
+      "label": "Live translation",
+      "input": 0.034,
+      "output": "-",
+      "cache_read": "-",
+      "cache_write": "-",
+      "cache_storage": "-"
+    }
+  ],
+  "pricing_source": "model_page+pricing_page",
+  "pricing_notes": [
+    "GPT-Realtime-Translate is priced by audio duration rather than text tokens."
+  ],
+  "pricing_unparsed": [],
+  "deprecated": false,
+  "icon_url": "https://developers.openai.com/OpenAI_Developers.svg",
+  "icon_file": "gpt-realtime-translate/icon.svg",
+  "model_types": [
+    "Realtime Models"
+  ],
+  "md_file": "gpt-realtime-translate/gpt-realtime-translate.md",
+  "json_file": "gpt-realtime-translate/gpt-realtime-translate.json"
+}

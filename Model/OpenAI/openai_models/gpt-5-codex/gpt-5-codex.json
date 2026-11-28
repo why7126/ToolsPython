@@ -1,0 +1,103 @@
+{
+  "model_name": "gpt-5-codex",
+  "display_name": "GPT-5-Codex",
+  "vendor": "OpenAI",
+  "homepage": "https://developers.openai.com/api/docs/models/gpt-5-codex",
+  "series": "GPT-5",
+  "description": "GPT-5-Codex is a version of GPT-5 optimized for agentic coding tasks in Codex or similar environments.\nIt's available in the Responses API only and the underlying model snapshot will be regularly updated.\nIf you want to learn more about prompting GPT-5-Codex, refer to our dedicated guide.",
+  "tagline": "A version of GPT-5 optimized for agentic coding in Codex",
+  "input_modalities": [
+    "Text（文本）",
+    "Image（图片）"
+  ],
+  "output_modalities": [
+    "Text（文本）"
+  ],
+  "context_length": 400000,
+  "max_input_tokens": 272000,
+  "max_output_tokens": 128000,
+  "max_reasoning_tokens": null,
+  "knowledge_cutoff": "2024-09-30",
+  "endpoints": [
+    "Responses"
+  ],
+  "features": [
+    "streaming",
+    "structured_outputs",
+    "function_calling",
+    "image_input",
+    "web_search",
+    "prompt_caching"
+  ],
+  "unsupported_features": [],
+  "reasoning_efforts": [],
+  "tools": [
+    "function_calling",
+    "web_search"
+  ],
+  "default_snapshot": "gpt-5-codex",
+  "snapshots": [
+    "gpt-5-codex"
+  ],
+  "release_date": null,
+  "release_date_source": "",
+  "pricing": {
+    "text": {
+      "unit": "$/M tokens",
+      "input": 1.25,
+      "output": 10.0,
+      "cache_read": 0.125,
+      "cache_write": "-",
+      "cache_storage": "-"
+    },
+    "image": {
+      "unit": "-",
+      "input": "-",
+      "output": "-",
+      "cache_read": "-",
+      "cache_write": "-",
+      "cache_storage": "-"
+    },
+    "audio": {
+      "unit": "-",
+      "input": "-",
+      "output": "-",
+      "cache_read": "-",
+      "cache_write": "-",
+      "cache_storage": "-"
+    },
+    "video": {
+      "unit": "-",
+      "input": "-",
+      "output": "-",
+      "cache_read": "-",
+      "cache_write": "-",
+      "cache_storage": "-"
+    }
+  },
+  "pricing_all": [
+    {
+      "modality": "text",
+      "unit": "$/M tokens",
+      "label": "",
+      "input": 1.25,
+      "output": 10.0,
+      "cache_read": 0.125,
+      "cache_write": "-",
+      "cache_storage": "-"
+    }
+  ],
+  "pricing_source": "model_page",
+  "pricing_notes": [],
+  "pricing_unparsed": [],
+  "deprecated": true,
+  "icon_url": "https://developers.openai.com/OpenAI_Developers.svg",
+  "icon_file": "gpt-5-codex/icon.svg",
+  "model_types": [
+    "Reasoning Models",
+    "Chat Models",
+    "Coding Models"
+  ],
+  "md_file": "gpt-5-codex/gpt-5-codex.md",
+  "json_file": "gpt-5-codex/gpt-5-codex.json"
+}

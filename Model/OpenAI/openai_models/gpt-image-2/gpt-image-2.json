@@ -1,0 +1,105 @@
+{
+  "model_name": "gpt-image-2",
+  "display_name": "GPT-Image-2",
+  "vendor": "OpenAI",
+  "homepage": "https://developers.openai.com/api/docs/models/gpt-image-2",
+  "series": "GPT-Image",
+  "description": "GPT Image 2 is our state-of-the-art image generation model for fast, high-quality image generation and editing. It supports flexible image sizes and high-fidelity image inputs. Learn more in our image generation guide, or see the pricing page and image generation calculator for cost estimates.",
+  "tagline": "State-of-the-art image generation model",
+  "input_modalities": [
+    "Text（文本）",
+    "Image（图片）"
+  ],
+  "output_modalities": [
+    "Image（图片）"
+  ],
+  "context_length": null,
+  "max_input_tokens": null,
+  "max_output_tokens": null,
+  "max_reasoning_tokens": null,
+  "knowledge_cutoff": null,
+  "endpoints": [
+    "Batch",
+    "Image generation",
+    "Image edit"
+  ],
+  "features": [
+    "inpainting"
+  ],
+  "unsupported_features": [],
+  "reasoning_efforts": [],
+  "tools": [],
+  "default_snapshot": "gpt-image-2-2026-04-21",
+  "snapshots": [
+    "gpt-image-2-2026-04-21"
+  ],
+  "release_date": "2026-04-21",
+  "release_date_source": "snapshot",
+  "pricing": {
+    "text": {
+      "unit": "$/M tokens",
+      "input": 5.0,
+      "output": "-",
+      "cache_read": 1.25,
+      "cache_write": "-",
+      "cache_storage": "-"
+    },
+    "image": {
+      "unit": "$/M tokens",
+      "input": 8.0,
+      "output": 30.0,
+      "cache_read": 2.0,
+      "cache_write": "-",
+      "cache_storage": "-"
+    },
+    "audio": {
+      "unit": "-",
+      "input": "-",
+      "output": "-",
+      "cache_read": "-",
+      "cache_write": "-",
+      "cache_storage": "-"
+    },
+    "video": {
+      "unit": "-",
+      "input": "-",
+      "output": "-",
+      "cache_read": "-",
+      "cache_write": "-",
+      "cache_storage": "-"
+    }
+  },
+  "pricing_all": [
+    {
+      "modality": "image",
+      "unit": "$/M tokens",
+      "label": "",
+      "input": 8.0,
+      "output": 30.0,
+      "cache_read": 2.0,
+      "cache_write": "-",
+      "cache_storage": "-"
+    },
+    {
+      "modality": "text",
+      "unit": "$/M tokens",
+      "label": "",
+      "input": 5.0,
+      "output": "-",
+      "cache_read": 1.25,
+      "cache_write": "-",
+      "cache_storage": "-"
+    }
+  ],
+  "pricing_source": "pricing_page",
+  "pricing_notes": [],
+  "pricing_unparsed": [],
+  "deprecated": false,
+  "icon_url": "https://developers.openai.com/OpenAI_Developers.svg",
+  "icon_file": "gpt-image-2/icon.svg",
+  "model_types": [
+    "Image Generation Models"
+  ],
+  "md_file": "gpt-image-2/gpt-image-2.md",
+  "json_file": "gpt-image-2/gpt-image-2.json"
+}

@@ -1,0 +1,79 @@
+{
+  "model_name": "text-moderation-latest",
+  "display_name": "text-moderation",
+  "vendor": "OpenAI",
+  "homepage": "https://developers.openai.com/api/docs/models/text-moderation-latest",
+  "series": "moderation",
+  "description": "Moderation models are free models designed to detect harmful content. This is our text only moderation model; we expect omni-moderation-* models to be the best default moving forward.",
+  "tagline": "Previous generation text-only moderation model",
+  "input_modalities": [
+    "Text（文本）"
+  ],
+  "output_modalities": [
+    "Text（文本）"
+  ],
+  "context_length": null,
+  "max_input_tokens": null,
+  "max_output_tokens": 32768,
+  "max_reasoning_tokens": null,
+  "knowledge_cutoff": "2021-09-01",
+  "endpoints": [
+    "Moderation"
+  ],
+  "features": [],
+  "unsupported_features": [],
+  "reasoning_efforts": [],
+  "tools": [],
+  "default_snapshot": "text-moderation-007",
+  "snapshots": [
+    "text-moderation-007"
+  ],
+  "release_date": null,
+  "release_date_source": "",
+  "pricing": {
+    "text": {
+      "unit": "-",
+      "input": "-",
+      "output": "-",
+      "cache_read": "-",
+      "cache_write": "-",
+      "cache_storage": "-"
+    },
+    "image": {
+      "unit": "-",
+      "input": "-",
+      "output": "-",
+      "cache_read": "-",
+      "cache_write": "-",
+      "cache_storage": "-"
+    },
+    "audio": {
+      "unit": "-",
+      "input": "-",
+      "output": "-",
+      "cache_read": "-",
+      "cache_write": "-",
+      "cache_storage": "-"
+    },
+    "video": {
+      "unit": "-",
+      "input": "-",
+      "output": "-",
+      "cache_read": "-",
+      "cache_write": "-",
+      "cache_storage": "-"
+    }
+  },
+  "pricing_all": [],
+  "pricing_source": "",
+  "pricing_notes": [],
+  "pricing_unparsed": [],
+  "deprecated": true,
+  "icon_url": "https://developers.openai.com/OpenAI_Developers.svg",
+  "icon_file": "text-moderation-latest/icon.svg",
+  "model_types": [
+    "Moderation Models"
+  ],
+  "md_file": "text-moderation-latest/text-moderation-latest.md",
+  "json_file": "text-moderation-latest/text-moderation-latest.json"
+}

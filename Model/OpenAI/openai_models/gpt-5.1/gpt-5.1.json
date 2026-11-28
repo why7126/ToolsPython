@@ -1,0 +1,111 @@
+{
+  "model_name": "gpt-5.1",
+  "display_name": "GPT-5.1",
+  "vendor": "OpenAI",
+  "homepage": "https://developers.openai.com/api/docs/models/gpt-5.1",
+  "series": "GPT-5.1",
+  "description": "GPT-5.1 is our flagship model for coding and agentic tasks with configurable reasoning and non-reasoning effort.\nLearn more in our GPT-5.1 model guidance. Reasoning.effort supports: none (default), low, medium, and high.",
+  "tagline": "The best model for coding and agentic tasks with configurable reasoning effort",
+  "input_modalities": [
+    "Text（文本）",
+    "Image（图片）"
+  ],
+  "output_modalities": [
+    "Text（文本）"
+  ],
+  "context_length": 400000,
+  "max_input_tokens": null,
+  "max_output_tokens": 128000,
+  "max_reasoning_tokens": null,
+  "knowledge_cutoff": "2024-09-30",
+  "endpoints": [
+    "Chat Completions",
+    "Responses",
+    "Batch"
+  ],
+  "features": [
+    "streaming",
+    "structured_outputs",
+    "function_calling",
+    "file_search",
+    "file_uploads",
+    "image_input",
+    "web_search",
+    "prompt_caching"
+  ],
+  "unsupported_features": [],
+  "reasoning_efforts": [],
+  "tools": [
+    "function_calling",
+    "web_search",
+    "file_search",
+    "image_generation",
+    "code_interpreter",
+    "apply_patch",
+    "mcp"
+  ],
+  "default_snapshot": "gpt-5.1-2025-11-13",
+  "snapshots": [
+    "gpt-5.1-2025-11-13"
+  ],
+  "release_date": "2025-11-13",
+  "release_date_source": "snapshot",
+  "pricing": {
+    "text": {
+      "unit": "$/M tokens",
+      "input": 1.25,
+      "output": 10.0,
+      "cache_read": 0.125,
+      "cache_write": "-",
+      "cache_storage": "-"
+    },
+    "image": {
+      "unit": "-",
+      "input": "-",
+      "output": "-",
+      "cache_read": "-",
+      "cache_write": "-",
+      "cache_storage": "-"
+    },
+    "audio": {
+      "unit": "-",
+      "input": "-",
+      "output": "-",
+      "cache_read": "-",
+      "cache_write": "-",
+      "cache_storage": "-"
+    },
+    "video": {
+      "unit": "-",
+      "input": "-",
+      "output": "-",
+      "cache_read": "-",
+      "cache_write": "-",
+      "cache_storage": "-"
+    }
+  },
+  "pricing_all": [
+    {
+      "modality": "text",
+      "unit": "$/M tokens",
+      "label": "",
+      "input": 1.25,
+      "output": 10.0,
+      "cache_read": 0.125,
+      "cache_write": "-",
+      "cache_storage": "-"
+    }
+  ],
+  "pricing_source": "model_page",
+  "pricing_notes": [],
+  "pricing_unparsed": [],
+  "deprecated": true,
+  "icon_url": "https://developers.openai.com/OpenAI_Developers.svg",
+  "icon_file": "gpt-5.1/icon.svg",
+  "model_types": [
+    "Reasoning Models",
+    "Chat Models"
+  ],
+  "md_file": "gpt-5.1/gpt-5.1.md",
+  "json_file": "gpt-5.1/gpt-5.1.json"
+}

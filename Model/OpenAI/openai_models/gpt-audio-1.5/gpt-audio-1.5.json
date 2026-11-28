@@ -1,0 +1,106 @@
+{
+  "model_name": "gpt-audio-1.5",
+  "display_name": "GPT-Audio-1.5",
+  "vendor": "OpenAI",
+  "homepage": "https://developers.openai.com/api/docs/models/gpt-audio-1.5",
+  "series": "GPT-Audio",
+  "description": "The gpt-audio model is our first generally available audio model. It accepts\naudio inputs and outputs, and can be used in the Chat Completions REST API.",
+  "tagline": "The best voice model for audio in, audio out with Chat Completions.",
+  "input_modalities": [
+    "Text（文本）",
+    "Audio（音频）"
+  ],
+  "output_modalities": [
+    "Text（文本）",
+    "Audio（音频）"
+  ],
+  "context_length": 128000,
+  "max_input_tokens": null,
+  "max_output_tokens": 16384,
+  "max_reasoning_tokens": null,
+  "knowledge_cutoff": "2024-09-30",
+  "endpoints": [
+    "Chat Completions"
+  ],
+  "features": [
+    "streaming",
+    "function_calling"
+  ],
+  "unsupported_features": [],
+  "reasoning_efforts": [],
+  "tools": [],
+  "default_snapshot": "gpt-audio-1.5",
+  "snapshots": [
+    "gpt-audio-1.5"
+  ],
+  "release_date": null,
+  "release_date_source": "",
+  "pricing": {
+    "text": {
+      "unit": "$/M tokens",
+      "input": 2.5,
+      "output": 10.0,
+      "cache_read": "-",
+      "cache_write": "-",
+      "cache_storage": "-"
+    },
+    "image": {
+      "unit": "-",
+      "input": "-",
+      "output": "-",
+      "cache_read": "-",
+      "cache_write": "-",
+      "cache_storage": "-"
+    },
+    "audio": {
+      "unit": "$/M tokens",
+      "input": 32.0,
+      "output": 64.0,
+      "cache_read": "-",
+      "cache_write": "-",
+      "cache_storage": "-"
+    },
+    "video": {
+      "unit": "-",
+      "input": "-",
+      "output": "-",
+      "cache_read": "-",
+      "cache_write": "-",
+      "cache_storage": "-"
+    }
+  },
+  "pricing_all": [
+    {
+      "modality": "text",
+      "unit": "$/M tokens",
+      "label": "",
+      "input": 2.5,
+      "output": 10.0,
+      "cache_read": "-",
+      "cache_write": "-",
+      "cache_storage": "-"
+    },
+    {
+      "modality": "audio",
+      "unit": "$/M tokens",
+      "label": "",
+      "input": 32.0,
+      "output": 64.0,
+      "cache_read": "-",
+      "cache_write": "-",
+      "cache_storage": "-"
+    }
+  ],
+  "pricing_source": "model_page",
+  "pricing_notes": [],
+  "pricing_unparsed": [],
+  "deprecated": false,
+  "icon_url": "https://developers.openai.com/OpenAI_Developers.svg",
+  "icon_file": "gpt-audio-1.5/icon.svg",
+  "model_types": [
+    "Chat Models",
+    "Audio Models"
+  ],
+  "md_file": "gpt-audio-1.5/gpt-audio-1.5.md",
+  "json_file": "gpt-audio-1.5/gpt-audio-1.5.json"
+}

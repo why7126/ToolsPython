@@ -17,7 +17,7 @@ md_html2notion.py
     4. 调用 Notion API 创建页面，并把正文 block 分批 append 进去。
 
 用法示例：
-    方式一：在当前目录放一个 .env 文件（脚本会自动读取，无需手动 export）：
+    方式一：在 Notion/ 目录放一个 .env 文件（脚本会自动读取，无需手动 export）：
         NOTION_TOKEN="secret_xxx"
         NOTION_DATABASE_ID="xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
 
@@ -117,8 +117,8 @@ def normalize_notion_id(raw: str) -> str:
     """
     把用户贴的 database_id 统一成标准格式。
     支持直接传 32 位 ID，也支持整段 Notion 分享链接，例如：
-        <DATABASE_ID>?v=1af7e5672baf4507be98d38055efe876
-        https://www.notion.so/xxxx/<DATABASE_ID>?v=...
+        <ID>?v=<ID>
+        https://www.notion.so/xxxx/<ID>?v=...
     规则：数据库/页面的 ID 是链接里紧跟在页面名之后、"?" 之前的那一段 32 位十六进制串
     （分享链接里 "?v=" 后面那一串是视图 ID，不是数据库 ID，会被忽略）。
     """
@@ -660,7 +660,7 @@ def create_page(token: str, database_id: str, properties: dict, blocks: list) ->
 def main():
     # 先加载 .env（如果存在），再读取环境变量作为命令行参数默认值
     env_file_arg = "--env-file"
-    default_env_path = ".env"
+    default_env_path = Path(__file__).resolve().parents[1] / ".env"
     if env_file_arg in sys.argv:
         idx = sys.argv.index(env_file_arg)
         if idx + 1 < len(sys.argv):
@@ -675,7 +675,7 @@ def main():
                          help="目标数据库 ID（默认读取 .env 或环境变量 NOTION_DATABASE_ID）")
     parser.add_argument("--title", help="页面标题，默认取 Front Matter 的 title 或文件名")
     parser.add_argument("--props", help='额外属性，JSON 字符串，如 \'{"标签":["AI","效率"],"状态":"已发布"}\'')
-    parser.add_argument("--env-file", default=".env", help="指定 .env 文件路径（默认当前目录下的 .env）")
+    parser.add_argument("--env-file", default=default_env_path, help="指定 .env 文件路径（默认 Notion/.env）")
     args = parser.parse_args()
 
     if not args.token:

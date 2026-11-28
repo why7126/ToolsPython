@@ -1,0 +1,103 @@
+{
+  "model_name": "o3-pro",
+  "display_name": "o3-pro",
+  "vendor": "OpenAI",
+  "homepage": "https://developers.openai.com/api/docs/models/o3-pro",
+  "series": "o3",
+  "description": "The o-series of models are trained with reinforcement learning to think \nbefore they answer and perform complex reasoning. The o3-pro model uses more \ncompute to think harder and provide consistently better answers.\n\no3-pro is available in the Responses API only\nto enable support for multi-turn model interactions before responding to API \nrequests, and other advanced API features in the future. Since o3-pro is designed \nto tackle tough problems, some requests may take several minutes to finish. \nTo avoid timeouts, try using background mode.",
+  "tagline": "Version of o3 with more compute for better responses",
+  "input_modalities": [
+    "Text（文本）",
+    "Image（图片）"
+  ],
+  "output_modalities": [
+    "Text（文本）"
+  ],
+  "context_length": 200000,
+  "max_input_tokens": null,
+  "max_output_tokens": 100000,
+  "max_reasoning_tokens": null,
+  "knowledge_cutoff": "2024-06-01",
+  "endpoints": [
+    "Responses",
+    "Batch"
+  ],
+  "features": [
+    "structured_outputs",
+    "function_calling",
+    "image_input"
+  ],
+  "unsupported_features": [],
+  "reasoning_efforts": [],
+  "tools": [
+    "function_calling",
+    "file_search",
+    "image_generation",
+    "mcp",
+    "web_search"
+  ],
+  "default_snapshot": "o3-pro-2025-06-10",
+  "snapshots": [
+    "o3-pro-2025-06-10"
+  ],
+  "release_date": "2025-06-10",
+  "release_date_source": "snapshot",
+  "pricing": {
+    "text": {
+      "unit": "$/M tokens",
+      "input": 20.0,
+      "output": 80.0,
+      "cache_read": "-",
+      "cache_write": "-",
+      "cache_storage": "-"
+    },
+    "image": {
+      "unit": "-",
+      "input": "-",
+      "output": "-",
+      "cache_read": "-",
+      "cache_write": "-",
+      "cache_storage": "-"
+    },
+    "audio": {
+      "unit": "-",
+      "input": "-",
+      "output": "-",
+      "cache_read": "-",
+      "cache_write": "-",
+      "cache_storage": "-"
+    },
+    "video": {
+      "unit": "-",
+      "input": "-",
+      "output": "-",
+      "cache_read": "-",
+      "cache_write": "-",
+      "cache_storage": "-"
+    }
+  },
+  "pricing_all": [
+    {
+      "modality": "text",
+      "unit": "$/M tokens",
+      "label": "",
+      "input": 20.0,
+      "output": 80.0,
+      "cache_read": "-",
+      "cache_write": "-",
+      "cache_storage": "-"
+    }
+  ],
+  "pricing_source": "model_page",
+  "pricing_notes": [],
+  "pricing_unparsed": [],
+  "deprecated": false,
+  "icon_url": "https://developers.openai.com/OpenAI_Developers.svg",
+  "icon_file": "o3-pro/icon.svg",
+  "model_types": [
+    "Reasoning Models",
+    "Chat Models"
+  ],
+  "md_file": "o3-pro/o3-pro.md",
+  "json_file": "o3-pro/o3-pro.json"
+}

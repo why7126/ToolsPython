@@ -1,0 +1,112 @@
+{
+  "model_name": "gpt-4o-mini",
+  "display_name": "GPT-4o Mini",
+  "vendor": "OpenAI",
+  "homepage": "https://developers.openai.com/api/docs/models/gpt-4o-mini",
+  "series": "GPT-4o",
+  "description": "GPT-4o Mini (“o” for “omni”) is a fast, affordable small model for focused tasks.\nIt accepts both text and image inputs, and produces text outputs (including Structured Outputs). \nIt is ideal for fine-tuning, and model outputs from a larger model like GPT-4o can be distilled to GPT-4o-Mini to produce similar results at lower cost and latency.",
+  "tagline": "Fast, affordable small model for focused tasks",
+  "input_modalities": [
+    "Text（文本）",
+    "Image（图片）"
+  ],
+  "output_modalities": [
+    "Text（文本）"
+  ],
+  "context_length": 128000,
+  "max_input_tokens": null,
+  "max_output_tokens": 16384,
+  "max_reasoning_tokens": null,
+  "knowledge_cutoff": "2023-10-01",
+  "endpoints": [
+    "Chat Completions",
+    "Responses",
+    "Assistants",
+    "Batch",
+    "Fine-tuning"
+  ],
+  "features": [
+    "predicted_outputs",
+    "streaming",
+    "function_calling",
+    "fine_tuning",
+    "file_search",
+    "file_uploads",
+    "web_search",
+    "structured_outputs",
+    "image_input"
+  ],
+  "unsupported_features": [],
+  "reasoning_efforts": [],
+  "tools": [
+    "function_calling",
+    "web_search",
+    "file_search",
+    "image_generation",
+    "code_interpreter",
+    "mcp"
+  ],
+  "default_snapshot": "gpt-4o-mini-2024-07-18",
+  "snapshots": [
+    "gpt-4o-mini-2024-07-18"
+  ],
+  "release_date": "2024-07-18",
+  "release_date_source": "snapshot",
+  "pricing": {
+    "text": {
+      "unit": "$/M tokens",
+      "input": 0.15,
+      "output": 0.6,
+      "cache_read": 0.075,
+      "cache_write": "-",
+      "cache_storage": "-"
+    },
+    "image": {
+      "unit": "-",
+      "input": "-",
+      "output": "-",
+      "cache_read": "-",
+      "cache_write": "-",
+      "cache_storage": "-"
+    },
+    "audio": {
+      "unit": "-",
+      "input": "-",
+      "output": "-",
+      "cache_read": "-",
+      "cache_write": "-",
+      "cache_storage": "-"
+    },
+    "video": {
+      "unit": "-",
+      "input": "-",
+      "output": "-",
+      "cache_read": "-",
+      "cache_write": "-",
+      "cache_storage": "-"
+    }
+  },
+  "pricing_all": [
+    {
+      "modality": "text",
+      "unit": "$/M tokens",
+      "label": "",
+      "input": 0.15,
+      "output": 0.6,
+      "cache_read": 0.075,
+      "cache_write": "-",
+      "cache_storage": "-"
+    }
+  ],
+  "pricing_source": "model_page",
+  "pricing_notes": [],
+  "pricing_unparsed": [],
+  "deprecated": false,
+  "icon_url": "https://developers.openai.com/OpenAI_Developers.svg",
+  "icon_file": "gpt-4o-mini/icon.svg",
+  "model_types": [
+    "Chat Models"
+  ],
+  "md_file": "gpt-4o-mini/gpt-4o-mini.md",
+  "json_file": "gpt-4o-mini/gpt-4o-mini.json"
+}

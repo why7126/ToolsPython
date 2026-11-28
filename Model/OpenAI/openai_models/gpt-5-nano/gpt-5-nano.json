@@ -1,0 +1,109 @@
+{
+  "model_name": "gpt-5-nano",
+  "display_name": "GPT-5 nano",
+  "vendor": "OpenAI",
+  "homepage": "https://developers.openai.com/api/docs/models/gpt-5-nano",
+  "series": "GPT-5",
+  "description": "GPT-5 Nano is our fastest, cheapest version of GPT-5. It's great for\nsummarization and classification tasks. For most new speed- and\ncost-sensitive workloads, we recommend starting with\nGPT-5.6 Luna. Learn more in our\nModel guidance page.",
+  "tagline": "Fastest, most cost-efficient version of GPT-5",
+  "input_modalities": [
+    "Text（文本）",
+    "Image（图片）"
+  ],
+  "output_modalities": [
+    "Text（文本）"
+  ],
+  "context_length": 400000,
+  "max_input_tokens": 272000,
+  "max_output_tokens": 128000,
+  "max_reasoning_tokens": null,
+  "knowledge_cutoff": "2024-05-31",
+  "endpoints": [
+    "Chat Completions",
+    "Responses",
+    "Batch"
+  ],
+  "features": [
+    "streaming",
+    "function_calling",
+    "file_search",
+    "file_uploads",
+    "structured_outputs",
+    "image_input",
+    "prompt_caching"
+  ],
+  "unsupported_features": [],
+  "reasoning_efforts": [],
+  "tools": [
+    "function_calling",
+    "web_search",
+    "file_search",
+    "image_generation",
+    "code_interpreter",
+    "mcp"
+  ],
+  "default_snapshot": "gpt-5-nano-2025-08-07",
+  "snapshots": [
+    "gpt-5-nano-2025-08-07"
+  ],
+  "release_date": "2025-08-07",
+  "release_date_source": "snapshot",
+  "pricing": {
+    "text": {
+      "unit": "$/M tokens",
+      "input": 0.05,
+      "output": 0.4,
+      "cache_read": 0.005,
+      "cache_write": "-",
+      "cache_storage": "-"
+    },
+    "image": {
+      "unit": "-",
+      "input": "-",
+      "output": "-",
+      "cache_read": "-",
+      "cache_write": "-",
+      "cache_storage": "-"
+    },
+    "audio": {
+      "unit": "-",
+      "input": "-",
+      "output": "-",
+      "cache_read": "-",
+      "cache_write": "-",
+      "cache_storage": "-"
+    },
+    "video": {
+      "unit": "-",
+      "input": "-",
+      "output": "-",
+      "cache_read": "-",
+      "cache_write": "-",
+      "cache_storage": "-"
+    }
+  },
+  "pricing_all": [
+    {
+      "modality": "text",
+      "unit": "$/M tokens",
+      "label": "",
+      "input": 0.05,
+      "output": 0.4,
+      "cache_read": 0.005,
+      "cache_write": "-",
+      "cache_storage": "-"
+    }
+  ],
+  "pricing_source": "model_page",
+  "pricing_notes": [],
+  "pricing_unparsed": [],
+  "deprecated": false,
+  "icon_url": "https://developers.openai.com/OpenAI_Developers.svg",
+  "icon_file": "gpt-5-nano/icon.svg",
+  "model_types": [
+    "Reasoning Models",
+    "Chat Models"
+  ],
+  "md_file": "gpt-5-nano/gpt-5-nano.md",
+  "json_file": "gpt-5-nano/gpt-5-nano.json"
+}
